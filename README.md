@@ -1,3 +1,3 @@
 deployed website 
 
-naincyportfolio-production.up.railway.app
+https://naincyportfolio-production.up.railway.app
